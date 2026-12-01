@@ -1,5 +1,6 @@
 import LoyaltyCalculator from "./components/loyalty-calculator";
 import LeadForm from "./components/lead-form";
+import CinematicHero from "./components/cinematic-hero";
 
 const steps = [
   {
@@ -54,48 +55,7 @@ export default function Home() {
         </a>
       </header>
 
-      <section className="hero" id="inicio">
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-dot" /> FIDELIDADE COM JEITO DE COMÉRCIO LOCAL</div>
-          <h1>Seu comércio pode se tornar um <span>PontoAmado.</span></h1>
-          <p className="hero-description">
-            Conquistar um cliente é importante. Fazer com que ele queira voltar é ainda melhor.
-          </p>
-          <p className="hero-detail">
-            Crie seu próprio programa de fidelidade, reconheça quem escolhe você e transforme cada compra em mais um motivo para voltar.
-          </p>
-          <div className="hero-actions">
-            <a className="button button-primary" href="#contato">Quero transformar meu comércio <Arrow /></a>
-            <a className="text-link" href="#como-funciona">Descubra como funciona <span aria-hidden="true">↓</span></a>
-          </div>
-          <div className="hero-proof">
-            <div className="proof-avatars" aria-hidden="true"><span>J</span><span>M</span><span>A</span></div>
-            <p><strong>Feito para quem faz a vida do bairro acontecer.</strong><br />Simples para o comércio. Gostoso para o cliente.</p>
-          </div>
-        </div>
-
-        <div className="hero-visual" role="img" aria-label="Ilustração de um comércio de bairro e de uma recompensa de fidelidade">
-          <div className="visual-sun" />
-          <div className="visual-caption"><span>UM PONTO DE ENCONTRO</span><b>Seu comércio, mais perto de quem importa.</b></div>
-          <div className="shop-scene">
-            <div className="shop-window"><span className="window-plant">✿</span><span className="window-cup">☕</span></div>
-            <div className="shop-awning"><i /><i /><i /><i /><i /><i /></div>
-            <div className="shop-sign">casa bonita</div>
-            <div className="shop-door"><span className="door-glass" /><span className="door-handle" /></div>
-            <div className="shop-base" />
-          </div>
-          <div className="customer customer-one"><span className="customer-hair" /><span className="customer-body" /></div>
-          <div className="customer customer-two"><span className="customer-hair" /><span className="customer-body" /></div>
-          <div className="floating-card points-card">
-            <span className="card-icon">♡</span>
-            <span><b>Mais uma visita!</b><small>+10 pontos pra você</small></span>
-            <span className="card-plus">+10</span>
-          </div>
-          <div className="floating-card reward-card"><span className="reward-icon">✦</span><span><small>SUA RECOMPENSA</small><b>Um café por nossa conta</b></span><span className="reward-check">✓</span></div>
-          <div className="visual-stamp"><span>feito com</span><b>♡</b><span>carinho</span></div>
-          <div className="visual-bottom"><span>GENTE QUE VOLTA</span><span>NEGÓCIO QUE CRESCE</span></div>
-        </div>
-      </section>
+      <CinematicHero />
 
       <section className="research-section section-pad" aria-labelledby="research-title">
         <div className="research-heading">

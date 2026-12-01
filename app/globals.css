@@ -275,3 +275,215 @@ main .research-source{max-width:900px;margin-top:20px;color:#718187;font-size:11
 .footer-legal{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:18px}
 .footer-legal a{font-size:12px;color:inherit;opacity:.78;text-decoration:none}
 .footer-legal a:hover{opacity:1;text-decoration:underline}
+
+
+/* Hero cinematográfico PontoAmado — sequência original adaptada ao Next.js */
+main { overflow: clip; }
+.cinematic-hero {
+  position: relative;
+  height: 300vh;
+  min-height: 1900px;
+  background: #092f43;
+  isolation: isolate;
+}
+.cinematic-sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  background: #092f43;
+}
+.cinematic-canvas, .cinematic-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cinematic-canvas { display: block; object-fit: cover; filter: saturate(.88) brightness(.9); }
+.cinematic-shade {
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(4 29 43 / .83) 0%, rgb(4 29 43 / .68) 36%, rgb(4 29 43 / .18) 76%, rgb(4 29 43 / .08) 100%),
+    linear-gradient(0deg, rgb(4 29 43 / .62) 0%, transparent 34%, rgb(4 29 43 / .08) 100%);
+}
+.cinematic-content {
+  position: absolute;
+  z-index: 2;
+  left: clamp(28px, 9vw, 142px);
+  top: 50%;
+  transform: translateY(-48%);
+  width: min(650px, 57vw);
+  color: #fff;
+}
+.cinematic-eyebrow { color: #f9d69a; font-size: 11px; letter-spacing: 1.5px; }
+.cinematic-eyebrow .eyebrow-dot { background: #f7931e; box-shadow: 0 0 0 5px rgb(247 147 30 / .16); }
+.cinematic-content h1 {
+  max-width: 12ch;
+  margin: 25px 0 18px;
+  color: #fff;
+  font-size: clamp(45px, 5.4vw, 76px);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  font-weight: 900;
+  text-wrap: balance;
+}
+.cinematic-content h1 span { color: #ffd166; white-space: nowrap; }
+.cinematic-lead { max-width: 510px; margin: 0 0 11px; color: #fff; font-size: clamp(17px, 1.55vw, 21px); line-height: 1.5; font-weight: 800; }
+.cinematic-description { max-width: 490px; margin: 0; color: rgb(255 255 255 / .82); font-size: 15px; line-height: 1.75; }
+.cinematic-content .hero-actions { flex-wrap: wrap; gap: 20px 27px; margin-top: 28px; }
+.cinematic-content .button-primary { min-height: 52px; }
+.cinematic-text-link { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-size: 13px; font-weight: 800; }
+.cinematic-text-link:hover { color: #ffd166; }
+.cinematic-text-link span { font-size: 18px; }
+.cinematic-proof { display: flex; align-items: center; gap: 12px; margin-top: 35px; }
+.cinematic-proof>span { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid rgb(255 255 255 / .35); border-radius: 50%; color: #ffd166; font-size: 21px; }
+.cinematic-proof p { margin: 0; color: rgb(255 255 255 / .72); font-size: 11px; line-height: 1.6; }
+.cinematic-proof strong { color: #fff; font-size: 12px; }
+.cinematic-caption { position: absolute; z-index: 2; right: clamp(24px, 6vw, 90px); bottom: 34px; display: flex; align-items: center; gap: 13px; color: rgb(255 255 255 / .78); font-size: 9px; font-weight: 900; letter-spacing: 1.6px; }
+.cinematic-caption i { width: 35px; height: 1px; background: #f7931e; }
+.cinematic-scroll { position: absolute; z-index: 2; left: clamp(28px, 9vw, 142px); bottom: 35px; display: flex; align-items: center; gap: 11px; color: rgb(255 255 255 / .66); font-size: 8px; font-weight: 900; letter-spacing: 1.6px; }
+.cinematic-scroll span { width: 25px; height: 25px; border: 1px solid rgb(255 255 255 / .5); border-radius: 50%; position: relative; }
+.cinematic-scroll span:after { content: ""; position: absolute; left: 11px; top: 7px; width: 1px; height: 8px; background: #ffd166; }
+.benefit-photo-glow {
+  background:
+    linear-gradient(180deg, rgb(8 47 71 / .05), rgb(8 47 71 / .3)),
+    url("/media/cinematic/images/sobre.webp") center 45% / cover no-repeat !important;
+}
+.business-section {
+  background-image:
+    linear-gradient(90deg, #f0eee7 0%, rgb(240 238 231 / .97) 43%, rgb(240 238 231 / .68) 100%),
+    url("/media/cinematic/images/lojas.webp");
+  background-size: cover;
+  background-position: center;
+}
+.growth-promotions {
+  background-image: linear-gradient(145deg, rgb(255 250 241 / .96), rgb(255 255 255 / .94)), url("/media/cinematic/images/cardapio.webp");
+  background-size: cover;
+  background-position: center;
+}
+.final-cta {
+  background-image:
+    linear-gradient(120deg, rgb(11 65 96 / .96), rgb(8 47 71 / .9)),
+    url("/media/cinematic/images/contato.webp");
+  background-size: cover;
+  background-position: center 48%;
+}
+@media (max-width: 760px) {
+  .cinematic-hero { height: 230vh; min-height: 1450px; }
+  .cinematic-sticky { min-height: 560px; }
+  .cinematic-shade {
+    background:
+      linear-gradient(180deg, rgb(4 29 43 / .18) 0%, rgb(4 29 43 / .3) 25%, rgb(4 29 43 / .86) 72%, rgb(4 29 43 / .94) 100%),
+      linear-gradient(90deg, rgb(4 29 43 / .2), transparent);
+  }
+  .cinematic-content {
+    left: 25px;
+    right: 25px;
+    top: auto;
+    bottom: clamp(82px, 12vh, 112px);
+    width: auto;
+    transform: none;
+  }
+  .cinematic-content h1 { max-width: 13ch; margin: 17px 0 12px; font-size: clamp(36px, 9vw, 48px); }
+  .cinematic-lead { font-size: 16px; line-height: 1.45; }
+  .cinematic-description { font-size: 13px; line-height: 1.55; max-width: 40ch; }
+  .cinematic-content .hero-actions { gap: 13px 18px; margin-top: 19px; }
+  .cinematic-content .button-primary { width: 100%; min-height: 48px; font-size: 12px; }
+  .cinematic-text-link { font-size: 12px; }
+  .cinematic-proof { margin-top: 19px; }
+  .cinematic-proof>span { width: 29px; height: 29px; font-size: 18px; }
+  .cinematic-proof p, .cinematic-proof strong { font-size: 10px; }
+  .cinematic-caption { right: 22px; bottom: 22px; font-size: 7px; gap: 8px; letter-spacing: 1px; }
+  .cinematic-caption i { width: 18px; }
+  .cinematic-scroll { display: none; }
+  .business-section { background-image: linear-gradient(90deg, rgb(240 238 231 / .94), rgb(240 238 231 / .82)), url("/media/cinematic/images/lojas.webp"); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-hero { height: 100svh; min-height: 600px; }
+  .cinematic-sticky { position: relative; }
+  .cinematic-scroll { display: none; }
+}
+
+
+/* Hero cinematográfico: textos e momentos fiéis ao site de referência */
+.cinematic-hero { height: 440vh; min-height: 2400px; }
+.cinematic-moment {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: clamp(28px, 9vw, 142px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .55s ease, visibility .55s ease;
+  pointer-events: none;
+}
+.cinematic-moment.is-active { opacity: 1; visibility: visible; }
+.cinematic-original-copy { width: min(650px, 58vw); color: #fff; }
+.cinematic-original-kicker {
+  display: inline-block;
+  color: #ffd166;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.cinematic-original-copy h1 {
+  max-width: 13ch;
+  margin: 20px 0 17px;
+  color: #fff;
+  font-size: clamp(46px, 5.5vw, 78px);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -.045em;
+}
+.cinematic-original-copy p {
+  max-width: 510px;
+  margin: 0;
+  color: rgb(255 255 255 / .88);
+  font-size: clamp(17px, 1.6vw, 21px);
+  line-height: 1.55;
+}
+.cinematic-moment-right { justify-content: flex-end; }
+.cinematic-moment-center { justify-content: center; text-align: center; }
+.cinematic-original-panel {
+  width: min(520px, 48vw);
+  padding: clamp(26px, 4vw, 52px);
+  border: 1px solid rgb(255 255 255 / .28);
+  border-radius: 24px;
+  background: rgb(8 35 49 / .42);
+  box-shadow: 0 18px 70px rgb(0 0 0 / .16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.cinematic-original-panel p {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(25px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+.cinematic-original-panel .button { margin-top: 27px; pointer-events: auto; }
+.cinematic-scroll { z-index: 4; }
+@media (max-width: 760px) {
+  .cinematic-hero { height: 440vh; min-height: 2200px; }
+  .cinematic-moment {
+    align-items: flex-end;
+    padding: 34px 25px clamp(105px, 15vh, 140px);
+  }
+  .cinematic-original-copy { width: 100%; }
+  .cinematic-original-copy h1 { max-width: 12ch; font-size: clamp(39px, 10vw, 52px); }
+  .cinematic-original-copy p { max-width: 36ch; font-size: 16px; }
+  .cinematic-moment-right { justify-content: center; }
+  .cinematic-moment-center { justify-content: center; text-align: center; }
+  .cinematic-original-panel { width: 100%; padding: 28px 23px; }
+  .cinematic-original-panel p { font-size: clamp(25px, 7vw, 34px); }
+  .cinematic-original-panel .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-hero { height: 100svh; min-height: 600px; }
+  .cinematic-moment { transition: none; }
+}
